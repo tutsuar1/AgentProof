@@ -30,7 +30,6 @@ AI-assisted building is now common, but proof is still fragmented. Real work oft
 - **Builder Tool:** https://agentproof-phi.vercel.app/builder
 - **Examples:** https://agentproof-phi.vercel.app/examples
 - **PRD:** https://agentproof-phi.vercel.app/PRD.md
-- **Original Repo:** https://github.com/HakimIqbal/agentproof
 
 ---
 
